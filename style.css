@@ -1,0 +1,59 @@
+/* Task 1: */
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+}
+
+.container {
+  max-width: 522px;
+  margin: 0 auto;
+  padding: 10px 20px 60px;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 24px;
+}
+
+label {
+  display: block;
+  font-size: 16px;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 8px 0 2px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+textarea {
+  height: 222px;
+  resize: vertical;
+  font-family: monospace;
+}
+
+input[type="submit"] {
+  width: 96%;
+  margin-top: 2px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #333;
+}
